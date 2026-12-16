@@ -1,0 +1,8 @@
+numpy==2.4.6
+polars==2.2.0
+pyarrow==25.0.0
+scipy==1.17.1
+pandas==3.0.6
+lightgbm==4.7.0
+rapidfuzz==3.14.7
+psutil==7.2.2
